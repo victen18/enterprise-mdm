@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,dob,email,phone,address,country,updated_at
+C001,Vikram,Nimmakuri,1990-04-12,VIKRAM@MAIL.COM,+91 98765 43210,12 MG Road,India,2026-07-01T10:00:00
+C002,Anita,Rao,1988-09-01,anita@example.com,+91 90000 11111,4 Park Street,IN,2026-07-02T09:00:00
+C003,John,Smith,1985-02-10,john.one@example.com,+1 212 555 0101,80 Main Street,US,2026-07-03T09:00:00
+C004,Future,Person,2099-01-01,future@example.com,,1 Time Road,IN,2026-07-03T09:00:00

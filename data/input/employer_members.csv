@@ -1,0 +1,4 @@
+employee_id,fname,lname,date_of_birth,work_email,telephone,home_address,country_name,modified_ts
+E900,Vikram,Nimmakuri,1990-04-12,vikram.new@mail.com,0091-98765-43210,12 MG RD,IN,2026-07-20T08:00:00
+E901,Sara,Khan,1992-05-20,sara@corp.com,+91 98888 22222,22 Lake View,India,2026-07-20T08:00:00
+E902,John,Smith,1985-02-10,john.other@corp.com,+1 415 555 0144,500 Bay Road,US,2026-07-20T08:00:00

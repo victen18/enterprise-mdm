@@ -1,0 +1,4 @@
+{"member_id": "P100", "given_name": " vikram ", "family_name": "N.", "birth_date": "12/04/1990", "email_address": "vikram@mail.com", "mobile": "9876543210", "street": "12, M.G. Rd.", "country_code": "IND", "last_modified": "2026-07-10T10:00:00"}
+{"member_id": "P101", "given_name": "Anitha", "family_name": "Rao", "birth_date": "1988-09-01", "email_address": "anita@example.com", "mobile": "9000011111", "street": "4 Park St", "country_code": "India", "last_modified": "2026-07-11T10:00:00"}
+{"member_id": "P102", "given_name": "John", "family_name": "Smith", "birth_date": "1985-02-10", "email_address": "john.two@example.com", "mobile": "+1 646 555 0199", "street": "9 West Avenue", "country_code": "USA", "last_modified": "2026-07-12T10:00:00"}
+{"member_id": "P103", "given_name": "", "family_name": "Missing", "birth_date": "", "email_address": "not-an-email", "mobile": "", "street": "Unknown", "country_code": "IN", "last_modified": "2026-07-12T10:00:00"}

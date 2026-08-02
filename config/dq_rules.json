@@ -1,0 +1,8 @@
+[
+  {"rule_id":"DQ001","name":"source key required","field":"source_record_id","type":"required","severity":"ERROR","action":"QUARANTINE","active":true},
+  {"rule_id":"DQ002","name":"first name required","field":"first_name_std","type":"required","severity":"ERROR","action":"QUARANTINE","active":true},
+  {"rule_id":"DQ003","name":"email syntax","field":"email_std","type":"regex","pattern":"^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$","allow_null":true,"severity":"WARNING","action":"CONTINUE","active":true},
+  {"rule_id":"DQ004","name":"DOB is not future","field":"date_of_birth","type":"not_future_date","allow_null":true,"severity":"ERROR","action":"QUARANTINE","active":true},
+  {"rule_id":"DQ005","name":"valid country","field":"country_code","type":"in_set","values":["IN","US","GB"],"severity":"ERROR","action":"QUARANTINE","active":true},
+  {"rule_id":"DQ006","name":"contact available","fields":["email_std","phone_std"],"type":"any_required","severity":"WARNING","action":"CONTINUE","active":true}
+]

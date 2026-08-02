@@ -1,0 +1,38 @@
+resources:
+  jobs:
+    mdm_pipeline:
+      name: enterprise-mdm-${bundle.target}
+      max_concurrent_runs: 1
+      queue:
+        enabled: true
+      job_clusters:
+        - job_cluster_key: mdm_cluster
+          new_cluster:
+            spark_version: 16.4.x-scala2.12
+            node_type_id: Standard_D4ds_v5
+            autoscale: {min_workers: 2, max_workers: 8}
+            data_security_mode: SINGLE_USER
+      tasks:
+        - task_key: setup
+          job_cluster_key: mdm_cluster
+          spark_python_task: {python_file: ../src/databricks_pipeline.py, parameters: [setup]}
+        - task_key: ingest
+          depends_on: [{task_key: setup}]
+          job_cluster_key: mdm_cluster
+          spark_python_task: {python_file: ../src/databricks_pipeline.py, parameters: [ingest]}
+          max_retries: 2
+          min_retry_interval_millis: 60000
+        - task_key: standardize_and_quality
+          depends_on: [{task_key: ingest}]
+          job_cluster_key: mdm_cluster
+          spark_python_task: {python_file: ../src/databricks_pipeline.py, parameters: [quality]}
+        - task_key: resolve_and_golden
+          depends_on: [{task_key: standardize_and_quality}]
+          job_cluster_key: mdm_cluster
+          spark_python_task: {python_file: ../src/databricks_pipeline.py, parameters: [golden]}
+        - task_key: reconcile
+          depends_on: [{task_key: resolve_and_golden}]
+          job_cluster_key: mdm_cluster
+          spark_python_task: {python_file: ../src/databricks_pipeline.py, parameters: [reconcile]}
+      tags: {domain: customer, product: mdm, environment: "${bundle.target}"}
+

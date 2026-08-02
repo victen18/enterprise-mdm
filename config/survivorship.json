@@ -1,0 +1,9 @@
+{
+  "source_precedence": ["CRM","PORTAL","EMPLOYER"],
+  "attributes": {
+    "first_name":"source_then_recency","last_name":"source_then_recency",
+    "date_of_birth":"source_then_recency","email":"valid_then_recency_then_source",
+    "phone":"valid_then_recency_then_source","address":"recency_then_source",
+    "country_code":"source_then_recency"
+  }
+}

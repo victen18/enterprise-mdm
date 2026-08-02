@@ -1,0 +1,6 @@
+[
+  {"source_id":"CRM","format":"csv","path":"data/input/crm_customers.csv","primary_key":"customer_id","trust_rank":1,"active":true},
+  {"source_id":"PORTAL","format":"jsonl","path":"data/input/portal_customers.jsonl","primary_key":"member_id","trust_rank":2,"active":true},
+  {"source_id":"EMPLOYER","format":"csv","path":"data/input/employer_members.csv","primary_key":"employee_id","trust_rank":3,"active":true},
+  {"source_id":"CRM","format":"csv","path":"data/input/crm_customers_duplicate.csv","primary_key":"customer_id","trust_rank":1,"active":true}
+]

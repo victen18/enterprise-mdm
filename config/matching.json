@@ -1,0 +1,6 @@
+{
+  "auto_match_threshold": 0.85,
+  "review_threshold": 0.70,
+  "weights": {"email":0.30,"phone":0.25,"name":0.20,"dob":0.15,"address":0.10},
+  "strong_identifiers": ["email_std","phone_std"]
+}
